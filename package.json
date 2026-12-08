@@ -1,0 +1,15 @@
+{
+  "name": "adaptive-rps",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adaptive RPS - Rock-Paper-Scissors with an active/passive habit-learning AI",
+  "scripts": {
+    "build": "npm install --prefix client && npm run build --prefix client && npm install --prefix server",
+    "start": "node server/index.js",
+    "dev": "concurrently -n SERVER,CLIENT -c magenta,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "simulate": "node scripts/simulate.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

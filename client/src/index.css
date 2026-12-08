@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #070913;
+    overflow-x: hidden;
+  }
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(3%, -4%, 0) scale(1.06);
+  }
+}
+
+.animate-drift-slow {
+  animation: drift 18s ease-in-out infinite;
+}
+
+.animate-drift-reverse {
+  animation: drift 22s ease-in-out infinite reverse;
+}
